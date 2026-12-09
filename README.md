@@ -40,7 +40,8 @@
 | [Vitest](https://github.com/vitest-dev/vitest) | [Allow assigning to `import.meta.env`](https://github.com/vitest-dev/vitest/pull/11841) | ![Released in v5.1.1](https://img.shields.io/badge/released-v5.1.1-2ea44f) |
 | [Better Auth](https://github.com/better-auth/better-auth) | [Refresh remembered sessions after a `rememberMe: false` sign-in](https://github.com/better-auth/better-auth/pull/12181) | ![Released in v1.7.17](https://img.shields.io/badge/released-v1.7.17-2ea44f) |
 | [Better Auth](https://github.com/better-auth/better-auth) | [Keep the user when its deletion fails or a hook vetoes it](https://github.com/better-auth/better-auth/pull/12858) (co-author, from my [#12346](https://github.com/better-auth/better-auth/pull/12346)) | ![Released in v1.7.28](https://img.shields.io/badge/released-v1.7.28-2ea44f) |
-| [Logto](https://github.com/logto-io/logto) | [Send a Cross-Origin-Opener-Policy for the Admin Console](https://github.com/logto-io/logto/pull/10020) | ![Merged](https://img.shields.io/badge/merged-8250df) |
+| [Logto](https://github.com/logto-io/logto) | [Send a Cross-Origin-Opener-Policy for the Admin Console](https://github.com/logto-io/logto/pull/10020) | ![Released in v1.47.0](https://img.shields.io/badge/released-v1.47.0-2ea44f) |
+| [FastMCP](https://github.com/PrefectHQ/fastmcp) | [Add a Client-level `keep_alive` option for stdio transports](https://github.com/PrefectHQ/fastmcp/pull/6225) | ![Merged](https://img.shields.io/badge/merged-8250df) |
 
 </div>
 
