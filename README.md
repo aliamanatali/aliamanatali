@@ -13,6 +13,8 @@
 </p>
 
 <p align="center">
+  <a href="https://aliamanatali.com"><img src="https://img.shields.io/badge/Website-aliamanatali.com-c6f432?style=for-the-badge&logo=googlechrome&logoColor=black&labelColor=121211" alt="Ali Amanat Ali's website" /></a>
+  &nbsp;
   <a href="https://linkedin.com/in/aliamanatali"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Ali Amanat Ali on LinkedIn" /></a>
   &nbsp;
   <a href="mailto:aliamanatali218@gmail.com"><img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" alt="Email Ali Amanat Ali" /></a>
