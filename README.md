@@ -48,7 +48,7 @@
 | [Logto](https://github.com/logto-io/logto) | [Decode callback query parameters only once](https://github.com/logto-io/logto/pull/10419) | ![Merged](https://img.shields.io/badge/merged-8250df) |
 | [Logto](https://github.com/logto-io/logto) | [Correct the default country code for Arabic, Czech and Swedish](https://github.com/logto-io/logto/pull/10421) | ![Merged](https://img.shields.io/badge/merged-8250df) |
 | [FastMCP](https://github.com/PrefectHQ/fastmcp) | [Add a Client-level `keep_alive` option for stdio transports](https://github.com/PrefectHQ/fastmcp/pull/6225) | ![Released in v4.2.8](https://img.shields.io/badge/released-v4.2.8-2ea44f) |
-| [FastMCP](https://github.com/PrefectHQ/fastmcp) | [Submit the values of `FormInput` forms](https://github.com/PrefectHQ/fastmcp/pull/7690) | ![Merged](https://img.shields.io/badge/merged-8250df) |
+| [FastMCP](https://github.com/PrefectHQ/fastmcp) | [Submit the values of `FormInput` forms](https://github.com/PrefectHQ/fastmcp/pull/7690) | ![Released in v4.2.12](https://img.shields.io/badge/released-v4.2.12-2ea44f) |
 
 </div>
 
